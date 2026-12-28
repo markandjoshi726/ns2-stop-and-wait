@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 310" font-family="DejaVu Sans, sans-serif">
+<title>Seven successive TCP and ACK exchanges on a one-packet window</title>
+<rect width="980" height="310" rx="16" fill="#101d32"/>
+<text x="26" y="38" text-anchor="start" font-size="22" fill="#eaf3ff">TCP window = 1</text>
+<text x="940" y="38" text-anchor="end" font-size="16" fill="#68ddfb">TCP  ↘</text>
+<text x="830" y="38" text-anchor="end" font-size="16" fill="#ffbd68">ACK  ↗</text>
+<text x="20" y="110" text-anchor="start" font-size="15" fill="#eaf3ff">Sender</text>
+<path d="M120 105 H953" stroke="#7186a4"/>
+<text x="20" y="215" text-anchor="start" font-size="15" fill="#eaf3ff">Receiver</text>
+<path d="M120 210 H953" stroke="#7186a4"/>
+<text x="146.0" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">0.1000</text>
+<text x="198.416" y="236" text-anchor="middle" font-size="14" fill="#eaf3ff">Seq 0</text>
+<path d="M146.0 105 L198.416 210" stroke="#68ddfb" stroke-width="3"/>
+<circle cx="198.416" cy="210" r="4" fill="#68ddfb"/>
+<path d="M198.416 210 L250.832 105" stroke="#ffbd68" stroke-width="3"/>
+<circle cx="250.832" cy="105" r="4" fill="#ffbd68"/>
+<text x="250.832" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">0.5032</text>
+<text x="313.648" y="236" text-anchor="middle" font-size="14" fill="#eaf3ff">Seq 1</text>
+<path d="M250.832 105 L313.648 210" stroke="#68ddfb" stroke-width="3"/>
+<circle cx="313.648" cy="210" r="4" fill="#68ddfb"/>
+<path d="M313.648 210 L366.06399999999996 105" stroke="#ffbd68" stroke-width="3"/>
+<circle cx="366.06399999999996" cy="105" r="4" fill="#ffbd68"/>
+<text x="366.06399999999996" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">0.9464</text>
+<text x="428.88" y="236" text-anchor="middle" font-size="14" fill="#eaf3ff">Seq 2</text>
+<path d="M366.06399999999996 105 L428.88 210" stroke="#68ddfb" stroke-width="3"/>
+<circle cx="428.88" cy="210" r="4" fill="#68ddfb"/>
+<path d="M428.88 210 L481.296 105" stroke="#ffbd68" stroke-width="3"/>
+<circle cx="481.296" cy="105" r="4" fill="#ffbd68"/>
+<text x="481.296" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">1.3896</text>
+<text x="544.112" y="236" text-anchor="middle" font-size="14" fill="#eaf3ff">Seq 3</text>
+<path d="M481.296 105 L544.112 210" stroke="#68ddfb" stroke-width="3"/>
+<circle cx="544.112" cy="210" r="4" fill="#68ddfb"/>
+<path d="M544.112 210 L596.528 105" stroke="#ffbd68" stroke-width="3"/>
+<circle cx="596.528" cy="105" r="4" fill="#ffbd68"/>
+<text x="596.528" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">1.8328</text>
+<text x="659.3439999999999" y="236" text-anchor="middle" font-size="14" fill="#eaf3ff">Seq 4</text>
+<path d="M596.528 105 L659.3439999999999 210" stroke="#68ddfb" stroke-width="3"/>
+<circle cx="659.3439999999999" cy="210" r="4" fill="#68ddfb"/>
+<path d="M659.3439999999999 210 L711.76 105" stroke="#ffbd68" stroke-width="3"/>
+<circle cx="711.76" cy="105" r="4" fill="#ffbd68"/>
+<text x="711.76" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">2.2760</text>
+<text x="774.576" y="236" text-anchor="middle" font-size="14" fill="#eaf3ff">Seq 5</text>
+<path d="M711.76 105 L774.576 210" stroke="#68ddfb" stroke-width="3"/>
+<circle cx="774.576" cy="210" r="4" fill="#68ddfb"/>
+<path d="M774.576 210 L826.992 105" stroke="#ffbd68" stroke-width="3"/>
+<circle cx="826.992" cy="105" r="4" fill="#ffbd68"/>
+<text x="826.992" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">2.7192</text>
+<text x="889.808" y="236" text-anchor="middle" font-size="14" fill="#eaf3ff">Seq 6</text>
+<path d="M826.992 105 L889.808 210" stroke="#68ddfb" stroke-width="3"/>
+<circle cx="889.808" cy="210" r="4" fill="#68ddfb"/>
+<path d="M889.808 210 L942.2239999999999 105" stroke="#ffbd68" stroke-width="3"/>
+<circle cx="942.2239999999999" cy="105" r="4" fill="#ffbd68"/>
+<text x="942.2239999999999" y="83" text-anchor="middle" font-size="13" fill="#eaf3ff">3.1624</text>
+<text x="490" y="283" text-anchor="middle" font-size="16" fill="#c2cfdf">Simulation time (s)     →     Each ACK arrival releases the next packet.</text>
+</svg>
